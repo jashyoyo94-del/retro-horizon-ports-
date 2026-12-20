@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f8ff">
+<meta name="description" content="Retro Horizon Ports — a community catalogue of game ports for Linux handheld devices.">
+<title>Retro Horizon Ports | Game Ports for Handheld Devices</title>
+<style>
+:root{--ink:#17172b;--muted:#6e718c;--purple:#7657f6;--blue:#4c8dff;--line:#e8e9f5;--panel:#fff;--bg:#f7f8ff;--green:#138b5b;--orange:#c66b12;--shadow:0 12px 34px rgba(49,48,105,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 10% 0%,#eeeaff 0,transparent 34%),radial-gradient(ellipse at 92% 10%,#e5f2ff 0,transparent 32%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1180px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:#ffffffdc;backdrop-filter:blur(16px);border-bottom:1px solid #e9eafa}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 7px 18px #7657f64d}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;font-weight:800}.navlinks{display:flex;align-items:center;gap:24px;color:#555975;font-size:13px;font-weight:750}.navlinks a:hover{color:var(--purple)}.discord,.primary{border:0;border-radius:13px;padding:12px 17px;background:linear-gradient(110deg,var(--purple),var(--blue));color:white;font-weight:850;box-shadow:0 8px 20px #7657f633;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:.2s}.discord:hover,.primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px #7657f64a}.menu{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px}.hero{padding:76px 0 48px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:30px;background:#eeeaff;color:#6347dd;font-size:11px;font-weight:900;letter-spacing:.13em}.eyebrow i{width:7px;height:7px;border-radius:50%;background:#7657f6;box-shadow:0 0 0 4px #7657f622}.hero h1{font-size:clamp(42px,6vw,70px);line-height:.99;letter-spacing:-.055em;margin:20px 0 17px}.hero h1 span{background:linear-gradient(100deg,#7454ed,#428cf5);color:transparent;background-clip:text}.hero p{max-width:620px;color:var(--muted);line-height:1.75;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{display:inline-flex;align-items:center;justify-content:center;border:1px solid #dedff0;background:#fff;border-radius:13px;padding:12px 17px;font-weight:800;color:#4e5270}.hero-art{min-height:300px;border-radius:30px;background:linear-gradient(145deg,#211b54,#4c54b8 58%,#66b9ff);padding:25px;position:relative;overflow:hidden;box-shadow:0 25px 60px #4b56b833;color:#fff}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff38;border-radius:50%;width:280px;height:280px;right:-65px;top:-85px}.hero-art:after{width:190px;height:190px;right:-20px;top:-40px}.orbit{position:absolute;width:180px;height:180px;border:1px solid #ffffff55;border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%) rotate(-25deg) scaleY(.38)}.console{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%) rotate(-8deg);width:220px;height:145px;border-radius:28px;background:linear-gradient(145deg,#e7e8ff,#9da8ff);box-shadow:0 22px 45px #10123f80;display:flex;align-items:center;justify-content:space-around;color:#4b4d89}.console:before{content:"";position:absolute;inset:12px 62px;border-radius:13px;background:linear-gradient(135deg,#29245e,#6d7cff);box-shadow:inset 0 0 18px #0007}.cross{font-size:30px;font-weight:900;z-index:1}.buttons{z-index:1;color:#6255b9;font-size:20px;line-height:1.25}.art-caption{position:absolute;bottom:22px;left:25px;font-size:11px;letter-spacing:.2em;font-weight:900;color:#dce5ff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.stat{padding:17px 18px;background:#ffffffd9;border:1px solid #ebeafa;border-radius:17px;box-shadow:0 7px 22px #3d3b8510}.stat strong{font-size:26px;letter-spacing:-.04em}.stat span{display:block;color:var(--muted);font-size:11px;font-weight:800;margin-top:3px}.section{padding:44px 0 22px;scroll-margin-top:88px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}.kicker{font-size:10px;letter-spacing:.16em;font-weight:900;color:var(--purple);text-transform:uppercase}.section h2{font-size:clamp(25px,3vw,35px);letter-spacing:-.04em;margin:7px 0 5px}.section-head p{margin:0;color:var(--muted);font-size:13px}.count{border:1px solid var(--line);border-radius:30px;padding:8px 12px;color:#656984;background:#fff;font-size:11px;font-weight:850;white-space:nowrap}.toolbar{display:grid;grid-template-columns:minmax(180px,1fr) 190px 190px;gap:10px;margin:22px 0 18px}.field{width:100%;border:1px solid #e3e5f2;background:#fff;border-radius:13px;padding:13px 14px;outline:none;color:var(--ink);box-shadow:0 4px 14px #33334408}.field:focus{border-color:#9c8bff;box-shadow:0 0 0 3px #7657f61c}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.chip{border:1px solid #e4e5f1;background:#fff;border-radius:30px;padding:8px 13px;font-size:11px;font-weight:850;color:#696d88;cursor:pointer}.chip.active,.chip:hover{background:#eeeaff;color:#6347dd;border-color:#d9d0ff}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.card{background:var(--panel);border:1px solid #e9eaf4;border-radius:19px;overflow:hidden;box-shadow:0 7px 22px #2c2b5c09;transition:transform .22s,box-shadow .22s;min-width:0}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.cover{height:154px;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1,#4d4e99),var(--c2,#7e9df3));display:flex;align-items:center;justify-content:center;color:#fff}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:0}.cover:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#10102780,transparent 60%);pointer-events:none}.cover-art{position:absolute;inset:0;z-index:0;display:grid;place-items:center;text-align:center;padding:16px}.cover-art .symbol{font-size:42px;filter:drop-shadow(0 5px 8px #1117)}.cover-art b{display:block;max-width:90%;font-size:19px;line-height:1.05;text-shadow:0 2px 8px #0008;letter-spacing:-.04em}.cover-art small{display:block;margin-top:7px;font-size:9px;letter-spacing:.2em;font-weight:900;opacity:.8}.cover-label{position:absolute;z-index:2;left:12px;bottom:10px;font-size:9px;letter-spacing:.13em;font-weight:900;color:#fff;text-shadow:0 1px 4px #000}.card-body{padding:14px}.card-top{display:flex;justify-content:space-between;align-items:start;gap:8px}.card h3{font-size:14px;line-height:1.25;margin:0 0 7px;letter-spacing:-.02em}.badge{font-size:9px;font-weight:950;letter-spacing:.06em;padding:6px 8px;border-radius:30px;white-space:nowrap}.working{background:#e5f7ef;color:var(--green)}.soon{background:#fff1df;color:var(--orange)}.community{background:#edf0ff;color:#5a61b8}.future{background:#f0edff;color:#7258cf}.meta{font-size:10px;color:#8588a0;line-height:1.5;min-height:30px}.description{font-size:11px;color:#666a84;line-height:1.55;margin:9px 0 0;min-height:34px}.card-foot{border-top:1px solid #f0f0f7;margin-top:12px;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9px;color:#9294a8}.credit{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mini-link{color:#684fe0;font-weight:900;white-space:nowrap}.empty{grid-column:1/-1;text-align:center;padding:45px 15px;border:1px dashed #d9d9eb;border-radius:18px;color:var(--muted);background:#ffffff90}.featured{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.gta-card{border-radius:22px;overflow:hidden;position:relative;min-height:250px;background:linear-gradient(145deg,var(--c1),var(--c2));color:#fff;box-shadow:var(--shadow);isolation:isolate}.gta-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.8}.gta-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#111329ed 0%,#11132955 70%,#11132922)}.gta-content{position:absolute;inset:auto 18px 18px}.gta-content h3{font-size:24px;margin:0 0 5px;letter-spacing:-.04em}.gta-content p{font-size:11px;color:#e2e5ff;margin:0 0 12px;line-height:1.5}.gta-content .badge{display:inline-block;margin-bottom:9px}.join{display:inline-flex;border:1px solid #ffffff7a;background:#ffffff20;color:#fff;border-radius:10px;padding:9px 12px;font-size:10px;font-weight:950;backdrop-filter:blur(6px)}.join:hover{background:#fff;color:#34305f}.note{padding:15px 17px;border-radius:14px;background:#f0efff;border:1px solid #e3ddff;color:#5f5b88;font-size:11px;line-height:1.6;margin-top:16px}.footer{margin-top:55px;background:#17172e;color:#fff;padding:34px 0}.footer-inner{display:flex;justify-content:space-between;gap:25px;align-items:start}.footer p{color:#b8bad2;font-size:11px;line-height:1.7;max-width:700px}.footer small{color:#a5a7c1}.mobile-menu{display:none}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr .8fr}.featured{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:min(100% - 26px,560px)}.nav{height:66px}.navlinks{display:none}.menu{display:block}.hero{padding:48px 0 25px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:230px}.hero h1{font-size:46px}.stats{gap:8px}.stat{padding:13px 10px}.stat strong{font-size:21px}.stat span{font-size:9px}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:1/-1}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cover{height:130px}.card-body{padding:11px}.card h3{font-size:12px}.description{font-size:10px}.featured{grid-template-columns:1fr}.gta-card{min-height:220px}.section{padding-top:35px}.section-head{align-items:start}.footer-inner{display:block}}
+@media(max-width:370px){.grid{grid-template-columns:1fr}.cover{height:170px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+ <a class="brand" href="#home"><span class="logo">RH</span><span>RETRO HORIZON<small>PORTS CATALOGUE</small></span></a>
+ <nav class="navlinks"><a href="#catalogue">CATALOGUE</a><a href="#working">WORKING</a><a href="#upcoming">COMING SOON</a><a href="#gta">GTA PROJECTS</a></nav>
+ <a class="discord" href="https://discord.gg/sFnVPsZaAM" target="_blank" rel="noopener">Join Discord ↗</a>
+ <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+ <div><span class="eyebrow"><i></i> COMMUNITY PORTS LIBRARY</span>
+ <h1>PLAY BEYOND<br>THE <span>HORIZON.</span></h1>
+ <p>A community catalogue of game-port projects for R36S and other Linux handheld devices. Explore team-listed releases, community projects and ideas being considered for the future.</p>
+ <div class="hero-actions"><a class="primary" href="#catalogue">Explore catalogue ↓</a><a class="secondary" href="https://discord.gg/sFnVPsZaAM" target="_blank" rel="noopener">Join the community ↗</a></div>
+ <div class="stats"><div class="stat"><strong id="totalCount">—</strong><span>CATALOGUE ENTRIES</span></div><div class="stat"><strong id="workingCount">—</strong><span>TEAM-LISTED WORKING</span></div><div class="stat"><strong id="upcomingCount">—</strong><span>UPCOMING / FUTURE</span></div></div>
+ </div>
+ <div class="hero-art" aria-label="Original handheld console illustration"><div class="orbit"></div><div class="console"><span class="cross">✣</span><span class="buttons">●<br>● ●</span></div><div class="art-caption">YOUR NEXT PORT STARTS HERE</div></div>
+</div></section>
+
+<section class="section" id="catalogue"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">THE LIBRARY</div><h2>Explore the ports catalogue</h2><p>Search by title, browse status or narrow the list by genre.</p></div><span class="count" id="resultCount">All entries</span></div>
+ <div class="toolbar"><input class="field" id="searchInput" type="search" placeholder="⌕  Search games and projects…" aria-label="Search games"><select class="field" id="statusFilter" aria-label="Filter by status"><option value="all">All statuses</option><option value="working">Working</option><option value="upcoming">Coming soon</option><option value="community">Community listed</option><option value="future">Future idea</option></select><select class="field" id="genreFilter" aria-label="Filter by genre"><option value="all">All genres</option></select></div>
+ <div class="filters"><button class="chip active" data-quick="all">All projects</button><button class="chip" data-quick="working">✓ Working</button><button class="chip" data-quick="upcoming">Coming soon</button><button class="chip" data-quick="community">Community listed</button></div>
+ <div class="grid" id="catalogueGrid"></div>
+</div></section>
+
+<section class="section" id="working"><div class="wrap"><div class="section-head"><div><div class="kicker">TEAM COLLECTION</div><h2>Currently working ports</h2><p>Listed as working according to the Retro Horizon team catalogue.</p></div><span class="count">TEAM-LISTED</span></div><div class="grid" id="workingGrid"></div></div></section>
+
+<section class="section" id="upcoming"><div class="wrap"><div class="section-head"><div><div class="kicker">IN DEVELOPMENT / IDEAS</div><h2>Coming soon & future ports</h2><p>Plans and possibilities only — these are not guaranteed releases.</p></div><span class="count">UNCONFIRMED</span></div><div class="grid" id="upcomingGrid"></div><div class="note">Some titles were supplied in both the working and future lists (including Red Ball 5). They are retained in the requested sections; please confirm the intended status before publishing this catalogue as an official status tracker.</div></div></section>
+
+<section class="section" id="community"><div class="wrap"><div class="section-head"><div><div class="kicker">COMMUNITY DIRECTORY</div><h2>Additional community-listed ports</h2><p>These entries are shared as community listings and are not presented as Retro Horizon-developed projects.</p></div><span class="count">COMMUNITY LISTED</span></div><div class="grid" id="communityGrid"></div></div></section>
+
+<section class="section" id="gta"><div class="wrap"><div class="section-head"><div><div class="kicker">FEATURED COLLECTION</div><h2>Grand Theft Auto projects</h2><p>A dedicated view of current, upcoming and future GTA-related entries.</p></div><span class="count">GTA PROJECTS</span></div><div class="featured" id="gtaGrid"></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><div class="brand"><span class="logo">RH</span><span>RETRO HORIZON<small>PORTS CATALOGUE</small></span></div><p>Retro Horizon is an independent community development and porting project. All game names and trademarks belong to their respective owners. Game availability and compatibility may vary by device and operating system. Upcoming ports are not guaranteed releases.</p></div><div><a class="discord" href="https://discord.gg/sFnVPsZaAM" target="_blank" rel="noopener">Join Retro Horizon ↗</a><p><small>Unofficial community catalogue · Not affiliated with game publishers.</small></p><p><small>Selected cover images are linked from third-party game-art and store sources. Where a title-specific image could not be reliably identified, a custom Retro Horizon cover design is shown instead. All third-party artwork remains the property of its respective owner.</small></p></div></div></footer>
+
+<script>
+const discordMain="https://discord.gg/sFnVPsZaAM", gtaInvite="https://discord.gg/HV7uvS8s9w";
+const team=[
+["Ice Scream 1","Horror","Android","working"],["Ice Scream 2","Horror","Android","working"],["Ice Scream 3","Horror","Android","working"],["Ice Scream 4","Horror","Android","working"],["Ice Scream 5","Horror","Android","working"],["Ice Scream 6","Horror","Android","working"],["Ice Scream 7","Horror","Android","working"],["Ice Scream 8","Horror","Android","working"],["Evil Nun 1","Horror","Android","working"],["Evil Nun 2","Horror","Android","working"],["Mr. Meat 1","Horror","Android","working"],["Mr. Meat 2","Horror","Android","working"],["Kamala","Horror","Android","working"],["Soul Knight","Action / RPG","Android","working"],["Among Us","Party / Social","Multi-platform","working"],["Red Ball 4","Platformer","Android","working"],["Red Ball 5","Platformer","As listed by team","working"],["Level Devil","Platformer","Android / Web","working"],["GTA IV","Open-world action","PC","working"],["GTA Vice City Android","Open-world action","Android","working"]
+];
+const upcoming=[
+["Brawl Stars","Action / Multiplayer","Mobile","upcoming"],["Overpeek","Action","TBC","upcoming"],["Command & Conquer: Generals","Strategy","PC","upcoming"],["Rhythm Heaven Fever","Rhythm","Wii","upcoming"],["Los Angeles Crimes","Sandbox / Action","Android","upcoming"],["Angelo and Deemon","Adventure","PC / Mobile","upcoming"],["Baldi's Basics 2","Horror","TBC","future"],["Indian Bikes Driving 3D","Driving","Android","future"],["Minecraft: Story Mode","Adventure","Multi-platform","future"],["Red Ball 5","Platformer","Future list entry","future"],["Talking Tom Family","Casual","Mobile","future"],["Dead Cells","Action / Roguelite","Multi-platform","future"],["Hades","Action / Roguelike","PC / Console","future"],["Fruit Ninja","Arcade","Mobile","future"],["Temple Run","Endless runner","Mobile","future"],["1FPS Strike","Shooter","TBC","future"],["CarX Street","Racing","Mobile / PC","future"],["GTA 5 Legacy","Open-world action","PC","future"],["Gorilla Attack Park","Action","TBC","future"]
+];
+const communityNames=["Diablo 2","Shadow Fight 3","Shadow Fight","Modern Combat 2","Modern Combat 5","Bottle Flip","GTA IV: San Andreas Mod","Mr. Meat 2","Super Mario Sunshine","Super Mario Wonderland","GTA United","Discord Client","Leo's Fortune","Iron Man","Hulk","Payback","Slender","Cut the Rope","Minecraft Dungeons","Spider Fighter 3","Real Racing 1"];
+const community=communityNames.map(n=>[n,genreFor(n),"Various / not specified","community"]);
+function genreFor(n){if(/GTA|Grand Theft/i.test(n))return"Open-world action";if(/Ice Scream|Evil Nun|Mr. Meat|Slender|Baldi/i.test(n))return"Horror";if(/Mario|Red Ball|Leo's Fortune|Cut the Rope/i.test(n))return"Platformer";if(/Racing|CarX|Real Racing|Bikes/i.test(n))return"Racing";if(/Diablo|Hades|Dead Cells|Shadow Fight|Spider Fighter/i.test(n))return"Action / RPG";if(/Modern Combat|Iron Man|Hulk|1FPS/i.test(n))return"Action";if(/Rhythm/i.test(n))return"Rhythm";if(/Brawl|Among Us/i.test(n))return"Multiplayer";return"Arcade / Other";}
+const all=[...team,...upcoming,...community];
+const steam={
+"Among Us":"945360","Dead Cells":"588650","Hades":"1145360",
+"Minecraft Dungeons":"1672970","GTA IV":"12210",
+"GTA Vice City Android":"12110","GTA III Android":"12100",
+"GTA 5 Legacy":"271590","Level Devil":"3242750"
+};
+// Individually matched artwork sources. Other titles keep their own designed fallback
+// until a reliable, title-specific image source is added.
+const artwork={
+// Team-listed ports — Keplerians horror series
+"Ice Scream 1":"https://granny1.io/data/image/Ice-Scream-1-Scary-Horror.png",
+"Ice Scream 2":"https://media.plix.gg/flash/game-thumbs/ice-scream-horror-neighborhood-2/960.webp?v=1781780334943",
+"Ice Scream 3":"https://androidik.net/uploads/posts/2020-03/5e79392304ef5_1.jpg",
+"Ice Scream 4":"https://cdn-bgp.bluestacks.com/BGP/id/gametiles_com.keplerians.icescream4.jpg",
+"Ice Scream 5":"https://i.ytimg.com/vi/pdeePI5tVo0/maxresdefault.jpg",
+"Ice Scream 6":"https://i.ytimg.com/vi/0KeLdNzKIek/maxresdefault.jpg",
+"Ice Scream 7":"https://dl.memuplay.com/new_market/img/com.keplerians.icescreamseven.icon.2022-12-18-10-17-39.png",
+"Ice Scream 8":"https://img2.tapimg.net/post/images/7284cd30849a27cbf6f82fd443c4312f.png",
+"Evil Nun 1":"https://cdn.mobygames.com/8b9a04b2-96ab-11ee-b93a-02420a00018c.webp",
+"Evil Nun 2":"https://games.lol/wp-content/uploads/2023/05/evil-nun-2-pc-full-version.jpg",
+"Mr. Meat 1":"https://games.lol/wp-content/uploads/2021/11/mr-meat-horror-pc-full-version.jpg",
+"Mr. Meat 2":"https://cdn.devuego.es/portadas/mr-meat-2-prison-break.jpg",
+"Kamala":"https://images.gamegator.net/co863t",
+
+// Other team-listed ports
+"Soul Knight":"https://rs.0.gaoshouyou.com/i/aa/fc/98aad219d1fcca0c8fefac81ef5eb3b9.jpg",
+"Red Ball 4":"https://spacewaves-2.io/data/image/game/red-ball-4/red-ball-4.jpg",
+"Red Ball 5":"https://media.plix.gg/flash/game-thumbs/red-ball-5/960.webp?v=1784414636307",
+
+// Upcoming and future titles
+"Brawl Stars":"https://img.skich.io/games/icons/a75907fc-a105-40b2-9293-f773efd2f210.jpg",
+"Command & Conquer: Generals":"https://a.allegroimg.com/original/1163cb/a13f138540619ff636556c8978e2/Command-Conquer-Generals-PC-BOX-wersja-pudelkowa-gra-strategiczna",
+"Rhythm Heaven Fever":"https://cdn11.bigcommerce.com/s-kzjsut/images/stencil/1280x1280/products/3243/24477/pa.210723.1__56912.1690231632.jpg?c=2",
+"Los Angeles Crimes":"https://m.media-amazon.com/images/M/MV5BY2EyMzM2MTctZDFjZC00ZTgxLWFjZDEtNDQ4ODRkZWRjYzUwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+"Angelo and Deemon":"https://images.stopgame.ru/games/logos/25140/angelo_and_deemon_one_hell_of_a_quest-square.jpg",
+"Indian Bikes Driving 3D":"https://play-lh.googleusercontent.com/4GNlArCPZa_V_xF_A_LJ_AckFOJheAv-sOonWF3m2YXGcsiAbjnEe8ALX93h9EALRD0aeUknYGCHzqwzZoqhjG0=w240-h480",
+"Minecraft: Story Mode":"https://products.eneba.games/resized-products/qbuzkwbj8kskaphzcfsr_350x200_2x-0.jpg",
+"Talking Tom Family":"https://media.pocketgamer.biz/images/105446/73671/my-talking-tom-friends-art_s470.jpg",
+"Fruit Ninja":"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/1f/88/bb1f88a4-1e36-5141-a8a7-4e4f29acb937/Placeholder.mill/1024x1024wd.png",
+"Temple Run":"https://run3-online.io/data/image/game/temple-run/temple-run.png",
+"CarX Street":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/bf/75/debf75f0-006e-8a62-981b-4c3a5b93d6c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1920x1080ia-80.png",
+
+// Community-listed projects
+"Diablo 2":"https://cdn.mobygames.com/covers/9612638-diablo-ii-windows-front-cover.jpg",
+"Shadow Fight 3":"https://cdn-www.bluestacks.com/bs-images/featured_com.nekki.shadowfight3.jpg",
+"Shadow Fight":"https://cdn.mobygames.com/covers/9679896-shadow-fight-2-android-front-cover.png",
+"Modern Combat 2":"https://mkt-web.gameloft.com/static/b23985a6e4482ed11b901fb96fccc339.jpg",
+"Modern Combat 5":"https://images.blacknut.com/60224eff0457c021c5350640.jpg",
+"Bottle Flip":"https://is3-ssl.mzstatic.com/image/thumb/Purple111/v4/b7/ef/bf/b7efbf78-12c1-ca12-a5f1-3d0a7e8bcae2/source/512x512bb.jpg",
+"GTA IV: San Andreas Mod":"https://media.gtanet.com/images/5501-gta-iv-pc-boxart.jpg",
+"Super Mario Sunshine":"https://www.powerupgaming.ca/cdn/shop/products/15327_front.jpg?v=1730900526",
+"Super Mario Wonderland":"https://pbs.twimg.com/media/GE6KimMXIAATAMz.png",
+"Discord Client":"https://www.gaahleri.com/cdn/shop/files/gaahleri_discord.png?v=1767846644&width=1000",
+"Leo's Fortune":"https://gamespirit.org/image/leo%E2%80%99s-fortune/preload_mnl29_obloghka_leosfortune.jpg",
+"Iron Man":"https://down-vn.img.susercontent.com/file/sg-11134201-23010-lfat2fnooumv2b",
+"Hulk":"https://static.gamesmen.com.au/media/catalog/product/cache/57ddbad6affa8d28869fa47188b75842/x/b/xb3-incredible-hulk-new.jpg",
+"Slender":"https://media.plix.gg/flash/game-thumbs/slender-the-eight-pages/960.webp?v=1784414636307",
+"Cut the Rope":"https://fastly.mwm-storage.mwmcdn.com/raw_files/52f499ea-c30e-4d39-b874-ac7633b6f29a",
+"Spider Fighter 3":"https://images.forfun.com/v2/fetch/4a/4af41a8249782723eca0760e4de51ad7.png",
+"Real Racing 1":"https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co61n4.jpg",
+
+// GTA catalogue and featured-project art
+"GTA IV":"https://media.gtanet.com/images/5501-gta-iv-pc-boxart.jpg",
+"GTA Vice City Android":"https://media.moddb.com/images/games/1/1/65/gta_Vice-city-cover.jpg",
+"GTA III Android":"https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/12100/library_600x900.jpg",
+"GTA 5 Legacy":"https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900.jpg"
+};
+const palettes=[["#4d2b77","#d05c9a"],["#183d72","#46a7d5"],["#3b286c","#8b6cf0"],["#155b62","#5cc9ae"],["#713b2f","#e49a5c"],["#29345f","#778be8"],["#5d315c","#ce76b5"],["#31513d","#91bb67"]];
+const symbols={"Horror":"☠","Platformer":"◆","Action / RPG":"⚔","Open-world action":"▰","Party / Social":"●","Racing":"🏁","Driving":"↗","Strategy":"♟","Rhythm":"♫","Adventure":"◇","Arcade":"✦","Endless runner":"➜","Casual":"✿","Multiplayer":"✣"};
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function statusInfo(s){return s==="working"?["WORKING","working"]:s==="upcoming"?["COMING SOON","soon"]:s==="community"?["COMMUNITY LISTED","community"]:["FUTURE IDEA","future"];}
+function makeFallbackCover(name,genre,palette){
+ const symbol=symbols[genre]||"✦";
+ const title=esc(name).replace(/&amp;/g,"&");
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${palette[0]}"/><stop offset="1" stop-color="${palette[1]}"/></linearGradient><radialGradient id="r"><stop stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+ <rect width="600" height="900" fill="url(#g)"/><circle cx="450" cy="210" r="250" fill="url(#r)"/><circle cx="110" cy="730" r="230" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="3"/><path d="M0 610 L600 390 L600 900 L0 900Z" fill="#10112c" fill-opacity=".28"/><path d="M40 80 H560 M40 820 H560" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+ <text x="300" y="360" text-anchor="middle" font-family="Arial,sans-serif" font-size="100" fill="#fff" opacity=".9">${symbol}</text>
+ <text x="300" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#fff">${title}</text>
+ <text x="300" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" letter-spacing="4" fill="#fff" opacity=".85">${esc(genre.toUpperCase())}</text>
+ <text x="300" y="850" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="5" fill="#fff" opacity=".8">RETRO HORIZON</text></svg>`;
+ return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
+}
+function cover(name,genre,index,large=false){
+ const p=palettes[index%palettes.length],id=steam[name];
+ const symbol=symbols[genre]||"✦";
+ const fallback=makeFallbackCover(name,genre,p);
+ const remote=artwork[name]||(id?`https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`:"");
+ const initial=remote||fallback;
+ const usedFallback=remote?"0":"1";
+ const img=`<img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="${esc(name)} game artwork" src="${initial}" data-fallback-src="${fallback}" data-used-fallback="${usedFallback}" onload="this.parentElement.classList.add('has-art')" onerror="if(this.dataset.usedFallback==='0'){this.dataset.usedFallback='1';this.src=this.dataset.fallbackSrc;}else{this.style.display='none';this.parentElement.classList.remove('has-art')}">`;
+ const inner=`<div class="cover-art"><div><span class="symbol">${symbol}</span><b>${esc(name)}</b></div></div>`;
+ return `<div class="cover" style="--c1:${p[0]};--c2:${p[1]}">${img}${inner}<span class="cover-label">RH / PORTS</span></div>`;
+}
+function card(item,index){const [name,genre,platform,status]=item,st=statusInfo(status);let credit=status==="community"?"Community listing · Developer not verified":status==="working"?"Retro Horizon team list":"Unconfirmed project";let desc=status==="working"?"Listed as currently working by the team.":status==="community"?"Community-listed project; development credit is not assigned here.":"A planned or possible project. Release is not confirmed.";return `<article class="card" data-name="${esc(name.toLowerCase())}" data-genre="${esc(genre)}" data-status="${status}">${cover(name,genre,index)}<div class="card-body"><div class="card-top"><h3>${esc(name)}</h3><span class="badge ${st[1]}">${st[0]}</span></div><div class="meta">${esc(genre)} · ${esc(platform)}</div><p class="description">${desc}</p><div class="card-foot"><span class="credit">${credit}</span><span>NO DOWNLOAD</span></div></div></article>`;}
+function renderList(el,items,offset=0){el.innerHTML=items.length?items.map((x,i)=>card(x,i+offset)).join(""):`<div class="empty">No matching projects. Try another search or clear the filters.</div>`;}
+renderList(document.getElementById("workingGrid"),team);
+renderList(document.getElementById("upcomingGrid"),upcoming,team.length);
+renderList(document.getElementById("communityGrid"),community,team.length+upcoming.length);
+document.getElementById("totalCount").textContent=all.length;
+document.getElementById("workingCount").textContent=team.length;
+document.getElementById("upcomingCount").textContent=upcoming.length;
+const genres=[...new Set(all.map(x=>x[1]))].sort(),genreSelect=document.getElementById("genreFilter");
+genres.forEach(g=>{let o=document.createElement("option");o.value=g;o.textContent=g;genreSelect.appendChild(o)});
+const search=document.getElementById("searchInput"),statusSelect=document.getElementById("statusFilter");
+function filter(){const q=search.value.trim().toLowerCase(),s=statusSelect.value,g=genreSelect.value;let results=all.filter(x=>(!q||x[0].toLowerCase().includes(q)||x[1].toLowerCase().includes(q)||x[2].toLowerCase().includes(q))&&(s==="all"||x[3]===s)&&(g==="all"||x[1]===g));renderList(document.getElementById("catalogueGrid"),results);document.getElementById("resultCount").textContent=`${results.length} ${results.length===1?"entry":"entries"}`;document.querySelectorAll("[data-quick]").forEach(b=>b.classList.toggle("active",b.dataset.quick===s));}
+[search,statusSelect,genreSelect].forEach(el=>el.addEventListener("input",filter));
+document.querySelectorAll("[data-quick]").forEach(b=>b.addEventListener("click",()=>{statusSelect.value=b.dataset.quick;filter()}));
+const gtaItems=[
+["GTA IV","WORKING","PC","working","https://media.gtanet.com/images/5501-gta-iv-pc-boxart.jpg","GTA IV — JOIN PROJECT"],
+["GTA Vice City Android","WORKING","Android","working","https://media.moddb.com/images/games/1/1/65/gta_Vice-city-cover.jpg",""],
+["GTA III Android","COMING SOON","Android","upcoming","https://cdn.cloudflare.steamstatic.com/steam/apps/12100/library_600x900.jpg",""],
+["GTA Vice City Stories PSP","COMING SOON","PSP","upcoming","https://images.launchbox-app.com/65f4a05c-5187-4d33-85ec-57ef5fc801bc.png",""],
+["GTA 5 Legacy","FUTURE PORT","PC","future","https://cdn.cloudflare.steamstatic.com/steam/apps/271590/library_600x900.jpg","GTA 5 — JOIN PROJECT"]
+];
+document.getElementById("gtaGrid").innerHTML=gtaItems.map((x,i)=>{let p=palettes[(i+2)%palettes.length],badge=x[1]==="WORKING"?"working":x[1]==="COMING SOON"?"soon":"future",fallback=makeFallbackCover(x[0],"Open-world action",p);return `<article class="gta-card" style="--c1:${p[0]};--c2:${p[1]}">${x[4]?`<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${x[4]}" alt="${esc(x[0])} promotional artwork" onerror="if(this.dataset.fallback!=='1'){this.dataset.fallback='1';this.src='${fallback}'}else{this.remove()}">`:`<img loading="lazy" src="${fallback}" alt="${esc(x[0])} cover artwork">`}<div class="gta-content"><span class="badge ${badge}">${x[1]}</span><h3>${esc(x[0])}</h3><p>${esc(x[2])} · ${x[3]==="working"?"Listed as working":x[3]==="upcoming"?"Unconfirmed upcoming entry":"Future possibility"}</p>${x[5]?`<a class="join" href="${gtaInvite}" target="_blank" rel="noopener">${x[5]} ↗</a>`:""}</div></article>`}).join("");
+document.getElementById("menuBtn").addEventListener("click",()=>{const nav=document.querySelector(".navlinks");const open=nav.style.display==="flex";nav.style.cssText=open?"":"display:flex;position:absolute;top:65px;left:0;right:0;padding:18px 24px;background:#fff;flex-direction:column;align-items:flex-start;border-bottom:1px solid #eee;box-shadow:0 12px 20px #2221";});
+</script>
+</body></html>
