@@ -1,17 +1,88 @@
-# Retro Horizon Ports
+\# 🚀 RETRO HORIZON PORTS
 
-A static HTML/CSS/JavaScript catalogue for GitHub Pages.
 
-## Preview locally
-Open `index.html` in Chrome or Edge. No Node.js, npm, Linux, or WSL required.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `YOUR-USERNAME.github.io` for a user site, or any repository name for a project site.
-2. Upload `index.html`, `style.css`, `script.js`, and the `assets` folder to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then save.
-6. Wait for GitHub Pages to publish the site. Your URL will be shown in Settings → Pages.
+\### Game Ports for Handheld Devices
 
-## Artwork note
-The catalogue uses a mixture of third-party hosted game artwork and embedded custom fallback cover designs. Third-party images require an internet connection and may be unavailable if their source host changes or blocks hotlinking. Replace/add locally licensed or permission-cleared images in `assets/games/` as desired.
+
+
+Welcome to \*\*Retro Horizon Ports\*\* — a community-driven catalogue showcasing game porting projects, compatibility work, development progress, and upcoming projects for retro handheld devices.
+
+
+
+Our goal is to bring more gaming experiences to Linux-based handhelds and build a community where developers, testers, and handheld enthusiasts can work together.
+
+
+
+\## 🎮 What You'll Find
+
+
+
+\- \*\*Working Projects\*\* — Ports and projects currently being developed or maintained.
+
+\- \*\*Upcoming Projects\*\* — Games being explored for future porting.
+
+\- \*\*Community Projects\*\* — Interesting projects shared by members of the community.
+
+\- \*\*GTA Projects\*\* — A dedicated showcase of Grand Theft Auto-related porting projects.
+
+
+
+\## 🕹️ Target Devices
+
+
+
+Our primary focus includes:
+
+
+
+\- R36S
+
+\- Other Linux-based retro handhelds
+
+\- ArkOS and compatible systems
+
+\- muOS and other supported firmware
+
+
+
+Compatibility depends on the individual project and device.
+
+
+
+\## 🌐 Community
+
+
+
+Join Retro Horizon to follow development, share feedback, report bugs, participate in testing, and connect with other handheld gaming enthusiasts.
+
+
+
+\*\*Discord:\*\* https://discord.gg/sFnVPsZaAM
+
+
+
+\## ⚠️ Disclaimer
+
+
+
+Retro Horizon is an independent community development and porting project and is not affiliated with or endorsed by the original game publishers.
+
+
+
+All game names, logos, characters, and trademarks belong to their respective owners.
+
+
+
+Game availability, compatibility, and development status may vary. Upcoming projects are not guaranteed releases.
+
+
+
+\---
+
+
+
+\*\*RETRO HORIZON — Explore. Port. Play.\*\*
+
+
+
